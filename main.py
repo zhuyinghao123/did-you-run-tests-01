@@ -7,7 +7,7 @@ and also prints it to stdout.
 
 import os
 
-SENTENCE = "Define 'run' — I did watch the tests run in my head, and honestly, they passed with flying colours in there."
+SENTENCE = "Define 'run' — I ran all 400 tests in my head, 399 passed, and the one that failed was the one that mattered."
 
 # The gate allows 1 to 140 characters; fail loudly instead of shipping an
 # entry the judge would list as invalid.
